@@ -4,7 +4,7 @@
   "description": "Simple REST API for DevOps Assignment",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "dependencies": {
     "express": "^4.17.1"
